@@ -1,0 +1,13 @@
+PyQt6
+pyqtgraph
+numpy
+scipy
+pandas
+mne
+pylsl
+brainflow
+matplotlib
+openpyxl
+reportlab
+pillow
+

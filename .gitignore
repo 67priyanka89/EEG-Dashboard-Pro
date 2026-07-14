@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+session_data/
+*.db
+exe_error.txt
+exe_final.txt
+exe_final2.txt
+exe_out3.txt
+exe_output.txt
